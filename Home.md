@@ -52,10 +52,11 @@ Prefix는 하위 목록을 구분으로 하며 선택적으로 사용한다.
 
 .default {
   /* 1. 정렬 (Alignment) */
-  text-align: center;
-  vertical-align: middle;
   display: flex;
   justify-content: center;
+  align-items : center;
+  vertical-align: middle;
+  text-align: center;
 
   /* 2. 너비와 높이 (Width and Height) */
   width: 200px;
